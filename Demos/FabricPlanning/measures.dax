@@ -9,7 +9,15 @@ Budget           = SUM ( fact_budget_2026[budget_revenue] )
 Budget COGS      = SUM ( fact_budget_2026[budget_cogs] )
 Variance         = [Actuals] - [Budget]
 Variance %       = DIVIDE ( [Variance], [Budget] )
-Units            = SUM ( fact_sales[units] )
+Units Sold       = SUM ( fact_sales[units] )
+
+// Budget for the months that already have actuals (Jan to Oct 2026). At year level the sheet compares
+// 10 months of actuals with 12 months of budget; these two give the like-for-like YTD view (-14.5%).
+Budget to date      = CALCULATE ( [Budget], dim_month[is_actual] = TRUE () )
+Variance % to date  = DIVIDE ( [Actuals] - [Budget to date], [Budget to date] )
+
+// Note: a measure can't be named "Units" on fact_sales, because the table already has a column
+// fact_sales[units] (names are case-insensitive). Hence "Units Sold".
 
 // Relationships (Model view, single direction, many-to-one):
 // fact_sales[month_start]       -> dim_month[month_start]
