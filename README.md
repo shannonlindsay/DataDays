@@ -1,8 +1,8 @@
-# Data Days Visual Asset Kit
+# Data Days Asset Kit
 
-Welcome to the official visual asset repository for **Data Days**.
+Welcome to the official asset repository for **Data Days**.
 
-This repo contains downloadable graphics you can use to share your Data Days excitement across social platforms, including LinkedIn and other channels! Keep the world posted with the #DataDays hashtag!
+This repo contains repeatable demos and downloadable graphics you can use to share your Data Days excitement across social platforms, including LinkedIn and other channels! Keep the world posted with the #DataDays hashtag!
 
 ## Official Event Page
 
